@@ -1,14 +1,75 @@
 {
-  "lastSuccessfulSync": "2026-11-29T20:53:29.982Z",
-  "startedAt": "2026-11-29T20:18:23.401Z",
-  "total": 1513,
+  "lastSuccessfulSync": "2026-12-01T02:20:57.208Z",
+  "startedAt": "2026-12-01T01:41:15.258Z",
+  "total": 1514,
   "addedKeys": [
-    "MGT01447",
-    "MGT01446",
-    "MGT01445",
-    "MGT01444",
-    "MGT01443",
-    "MGT01423"
+    "MGTS0025"
   ],
-  "imageCountChanges": []
+  "imageCountChanges": [
+    {
+      "key": "MGT00912",
+      "from": 3,
+      "to": 7
+    },
+    {
+      "key": "MGT01146",
+      "from": 3,
+      "to": 4
+    },
+    {
+      "key": "MGT01125",
+      "from": 3,
+      "to": 4
+    },
+    {
+      "key": "MGT00918",
+      "from": 3,
+      "to": 8
+    },
+    {
+      "key": "MGT00917",
+      "from": 3,
+      "to": 8
+    },
+    {
+      "key": "MGT00913",
+      "from": 3,
+      "to": 8
+    },
+    {
+      "key": "MGT00908",
+      "from": 6,
+      "to": 12
+    },
+    {
+      "key": "MGT00910",
+      "from": 3,
+      "to": 7
+    },
+    {
+      "key": "MGT00915",
+      "from": 3,
+      "to": 8
+    },
+    {
+      "key": "MGT00914",
+      "from": 3,
+      "to": 7
+    },
+    {
+      "key": "MGT00916",
+      "from": 3,
+      "to": 8
+    },
+    {
+      "key": "MGT00909",
+      "from": 3,
+      "to": 8
+    },
+    {
+      "key": "MGT01145",
+      "from": 3,
+      "to": 4
+    }
+  ]
 }
