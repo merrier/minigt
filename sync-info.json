@@ -1,7 +1,18 @@
 {
-  "lastSuccessfulSync": "2026-12-14T04:10:34.970Z",
-  "startedAt": "2026-12-14T03:38:31.730Z",
-  "total": 1514,
-  "addedKeys": [],
+  "lastSuccessfulSync": "2026-12-16T05:56:08.624Z",
+  "startedAt": "2026-12-15T09:56:28.411Z",
+  "total": 1524,
+  "addedKeys": [
+    "MGT01458",
+    "MGT01457",
+    "MGT01456",
+    "MGT01455",
+    "MGT01454",
+    "MGT01453",
+    "MGT01467",
+    "MGT01466",
+    "MGT01465",
+    "MGT01389"
+  ],
   "imageCountChanges": []
 }
