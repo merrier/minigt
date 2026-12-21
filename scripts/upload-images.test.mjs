@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { mock } from 'node:test';
 import axios from 'axios';
 import { uploadImage } from './upload-images.js';
 
@@ -32,6 +33,7 @@ try {
   axios.post = mockPost;
   assert.equal(await uploadImage(imagePath), 'https://pic.imgdd.cc/i/test.png');
   assert.equal(requests[0].url, 'https://api.superbed.cn/upload');
+  assert.equal(requests[0].options.timeout, 180000);
   assert.equal(requests[0].options.headers['X-API-Key'], undefined);
   assert.match(requests[0].body, /name="token"\r\n\r\ntest-only-api-key\r\n/);
   assert.match(requests[0].body, /name="file"; filename="test.png"/);
@@ -58,6 +60,32 @@ try {
   for (const data of [{ err: 1, msg: 'Upload quota exceeded' }, { err: 0 }]) {
     axios.post = async (...args) => { await mockPost(...args); return { data }; };
     await assert.rejects(uploadImage(imagePath), /上传失败/);
+  }
+  assert.equal(requests.length, 4);
+
+  const timer = mock.method(globalThis, 'setTimeout', resolve => resolve());
+  try {
+    requests.length = 0;
+    axios.post = async (...args) => {
+      const result = await mockPost(...args);
+      if (requests.length === 1) throw Object.assign(new Error('timeout'), { code: 'ECONNABORTED' });
+      if (requests.length === 2) throw Object.assign(new Error('reset'), { code: 'ECONNRESET' });
+      if (requests.length === 3) throw Object.assign(new Error('unavailable'), { response: { status: 503 } });
+      return result;
+    };
+    assert.equal(await uploadImage(imagePath), 'https://pic.imgdd.cc/i/test.png');
+    assert.equal(requests.length, 4);
+    for (const { body } of requests) assert.match(body, /test image/);
+
+    requests.length = 0;
+    axios.post = async (...args) => {
+      await mockPost(...args);
+      throw Object.assign(new Error('timeout'), { code: 'ETIMEDOUT' });
+    };
+    await assert.rejects(uploadImage(imagePath), /上传失败.*timeout/);
+    assert.equal(requests.length, 4);
+  } finally {
+    timer.mock.restore();
   }
 
   // 在临时目录运行真实 CLI，确认失败退出、停止后续上传且保存已有成果。

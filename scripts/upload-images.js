@@ -14,6 +14,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const DATA_FILE = process.env.MINIGT_DATA_FILE || path.join(__dirname, '..', 'data', 'products.json');
+const MAX_RETRIES = 3;
 
 // 上传图片到付费图床
 export async function uploadImage(imagePath) {
@@ -22,29 +23,40 @@ export async function uploadImage(imagePath) {
     throw new Error('请设置环境变量 SUPERBED_TOKEN');
   }
 
-  try {
-    const formData = new FormData();
-    formData.append('file', fs.createReadStream(imagePath));
-    formData.append('token', token); // 兼容接口实测仅表单认证可用，Header 方式返回 Missing API key。
-    formData.append('categories', 'minigt'); // 指定相册为minigt
+  for (let retry = 0; ; retry++) {
+    try {
+      const formData = new FormData();
+      formData.append('file', fs.createReadStream(imagePath));
+      formData.append('token', token); // 兼容接口实测仅表单认证可用，Header 方式返回 Missing API key。
+      formData.append('categories', 'minigt'); // 指定相册为minigt
 
-    const response = await axios.post('https://api.superbed.cn/upload', formData, {
-      timeout: 60000,
-      headers: {
-        ...formData.getHeaders()
+      const response = await axios.post('https://api.superbed.cn/upload', formData, {
+        timeout: 180000,
+        headers: {
+          ...formData.getHeaders()
+        }
+      });
+
+      if (response.data?.err === 0 && /^https?:\/\//.test(response.data.url || '')) {
+        return response.data.url;
+      } else {
+        throw new Error(response.data?.msg || '响应缺少有效图片 URL');
       }
-    });
+    } catch (error) {
+      const status = error.response?.status;
+      const retryable = status ? status === 408 || status >= 500
+        : ['ECONNABORTED', 'ETIMEDOUT', 'ECONNRESET', 'EAI_AGAIN'].includes(error.code);
+      if (retryable && retry < MAX_RETRIES) {
+        const delay = 2 ** retry;
+        console.warn(`上传失败（${status || error.code}），${delay} 秒后重试 ${retry + 1}/${MAX_RETRIES}`);
+        await new Promise(resolve => setTimeout(resolve, delay * 1000));
+        continue;
+      }
 
-    if (response.data?.err === 0 && /^https?:\/\//.test(response.data.url || '')) {
-      return response.data.url;
-    } else {
-      throw new Error(response.data?.msg || '响应缺少有效图片 URL');
+      const reason = error.response?.data?.detail || error.response?.data?.msg || error.message;
+      const message = (typeof reason === 'string' ? reason : error.message).replaceAll(token, '[REDACTED]');
+      throw new Error(`上传失败${status ? `（HTTP ${status}）` : ''}: ${message}`);
     }
-  } catch (error) {
-    const status = error.response?.status;
-    const reason = error.response?.data?.detail || error.response?.data?.msg || error.message;
-    const message = (typeof reason === 'string' ? reason : error.message).replaceAll(token, '[REDACTED]');
-    throw new Error(`上传失败${status ? `（HTTP ${status}）` : ''}: ${message}`);
   }
 }
 
