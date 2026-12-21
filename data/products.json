@@ -22444,5 +22444,104 @@
     ],
     "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2490",
     "firstSeenAt": "2026-12-15T09:56:28.411Z"
+  },
+  {
+    "id": "2505",
+    "sku": "MGT00934",
+    "name": "Land Rover Defender 110 Crew Cab Custom \"Spectre\"",
+    "scale": "1:64",
+    "marque": "007 Movie Car",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IGB7xGpISxICt8iyfpP.jpg",
+      "https://pic1.imgdb.cn/i/035IGBCXQK1pDXwcxVvIUq.jpg",
+      "https://pic1.imgdb.cn/i/035IGBG4ekFyLWLS4uzdd4.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2505",
+    "firstSeenAt": "2026-12-21T00:30:06.958Z"
+  },
+  {
+    "id": "2504",
+    "sku": "MGT00931",
+    "name": "Aston Martin DB5 “No Time To Die”",
+    "scale": "1:64",
+    "marque": "007 Movie Car",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IGBLjyhwvMuHPnUtnum.jpg",
+      "https://pic1.imgdb.cn/i/035IGBUmII4JDEv0mTdIJo.jpg",
+      "https://pic1.imgdb.cn/i/035IGBbK6BN9W7SF5rlUwy.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2504",
+    "firstSeenAt": "2026-12-21T00:30:06.958Z"
+  },
+  {
+    "id": "2503",
+    "sku": "KHMG335",
+    "name": "Subaru WRX STI Geometric V1",
+    "scale": "N/A",
+    "marque": "KAIDOHOUSE x MINI GT",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IGBwFAlKWfUDCMXlNcn.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2503",
+    "firstSeenAt": "2026-12-21T00:30:06.958Z"
+  },
+  {
+    "id": "2501",
+    "sku": "KHMG329",
+    "name": "Nissan Skyline GT-R R34 Kaido Works (V2 Aero) RS V1",
+    "scale": "N/A",
+    "marque": "KAIDOHOUSE x MINI GT",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IGCbihJjdl8yQhMAgEp.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2501",
+    "firstSeenAt": "2026-12-21T00:30:06.958Z"
+  },
+  {
+    "id": "2500",
+    "sku": "KHMG316",
+    "name": "Volkswagen T1 TAMIYA x KAIDO HOUSE \"Sand Scorcher\"",
+    "scale": "N/A",
+    "marque": "KAIDOHOUSE x MINI GT",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IGCyYnBJlNufvXQMktx.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2500",
+    "firstSeenAt": "2026-12-21T00:30:06.958Z"
+  },
+  {
+    "id": "2481",
+    "sku": "MGT01255",
+    "name": "Dodge Charger \"Fast & Furious\" Dominic Toretto",
+    "scale": "1:64",
+    "marque": "Full Collection",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IGD4KRTcjeVxibznBN5.jpg",
+      "https://pic1.imgdb.cn/i/035IGDC5Pf8fjidh5fpZHq.jpg",
+      "https://pic1.imgdb.cn/i/035IGDHESqOHDpMGGMkrW1.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2481",
+    "firstSeenAt": "2026-12-21T00:30:06.958Z"
+  },
+  {
+    "id": "2480",
+    "sku": "MGT01253",
+    "name": "Honda S2000 VeilSide Millenium \"The Fast and the Furious\" Johnny Tran",
+    "scale": "1:64",
+    "marque": "Honda",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IGDOUv0jId6o5KzeDb0.jpg",
+      "https://pic1.imgdb.cn/i/035IGDVMiGyqVCttv6JUHG.jpg",
+      "https://pic1.imgdb.cn/i/035IGDezBx7hayCYJgBXqN.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2480",
+    "firstSeenAt": "2026-12-21T00:30:06.958Z"
   }
 ]
