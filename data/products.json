@@ -22543,5 +22543,108 @@
     ],
     "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2480",
     "firstSeenAt": "2026-12-21T00:30:06.958Z"
+  },
+  {
+    "id": "2511",
+    "sku": "MGT01464",
+    "name": "Nissan LB-Super Silhouette (S15) SILVIA Red - Retro Liberty Walk",
+    "scale": "1:64",
+    "marque": "Full Collection",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IkHeFQDrx8ni0tlVGer.jpg",
+      "https://pic1.imgdb.cn/i/035IkHj2Rf4wbP0QyCS7IU.jpg",
+      "https://pic1.imgdb.cn/i/035IkHom3CS0k9dSFZWspg.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2511",
+    "firstSeenAt": "2026-12-21T20:58:57.851Z"
+  },
+  {
+    "id": "2510",
+    "sku": "MGT01463",
+    "name": "Honda Super-One Platinum White Pearl",
+    "scale": "1:64",
+    "marque": "Honda",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IkHuvIcEWoSzzTVivLP.jpg",
+      "https://pic1.imgdb.cn/i/035IkI0gMzNZOWPLF8mN5t.jpg",
+      "https://pic1.imgdb.cn/i/035IkI5rkvyO511sFyTCYL.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2510",
+    "firstSeenAt": "2026-12-21T20:58:57.851Z"
+  },
+  {
+    "id": "2509",
+    "sku": "MGT01462",
+    "name": "Lamborghini Countach 25th Anniversary Blu Acapulco Metallic",
+    "scale": "1:64",
+    "marque": "Lamborghini",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IkICjA6JxnDY6vOd3O8.jpg",
+      "https://pic1.imgdb.cn/i/035IkIIw0tmqk0q4ysN6Q0.jpg",
+      "https://pic1.imgdb.cn/i/035IkIMwyju0Bofdq8U8QL.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2509",
+    "firstSeenAt": "2026-12-21T20:58:57.851Z"
+  },
+  {
+    "id": "2508",
+    "sku": "MGT01461",
+    "name": "BMW Z8 Hellrot",
+    "scale": "1:64",
+    "marque": "BMW",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IkITKAAjdTENqJnAh0J.jpg",
+      "https://pic1.imgdb.cn/i/035IkIZ0qK1vDNtOiv4fzN.jpg",
+      "https://pic1.imgdb.cn/i/035IkIcuOkeV9eVxraurKg.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2508",
+    "firstSeenAt": "2026-12-21T20:58:57.851Z"
+  },
+  {
+    "id": "2507",
+    "sku": "MGT01460",
+    "name": "Lamborghini Revuelto Verde Citrea Matt",
+    "scale": "1:64",
+    "marque": "Lamborghini",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IkIjqBz2iFCaceuFYqQ.jpg",
+      "https://pic1.imgdb.cn/i/035IkIodnLuWAaSxGPAScJ.jpg",
+      "https://pic1.imgdb.cn/i/035IkIvOxpi4Mi6NB7aMfk.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2507",
+    "firstSeenAt": "2026-12-21T20:58:57.851Z"
+  },
+  {
+    "id": "2506",
+    "sku": "MGT01459",
+    "name": "Toyota Alphard 40 KUHL Metallic Green",
+    "scale": "1:64",
+    "marque": "Toyota",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IkJ1vhUg3JIYSmTDMRU.jpg",
+      "https://pic1.imgdb.cn/i/035IkJ90qPBo2ggsROP89v.jpg",
+      "https://pic1.imgdb.cn/i/035IkJFy05U6L15rYhliQN.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2506",
+    "firstSeenAt": "2026-12-21T20:58:57.851Z"
+  },
+  {
+    "id": "2502",
+    "sku": "KHMG333",
+    "name": "KH-47 V1",
+    "scale": "N/A",
+    "marque": "KAIDOHOUSE x MINI GT",
+    "status": "Pre-Order",
+    "images": [
+      "https://pic1.imgdb.cn/i/035IkJLqZmr8H0HJKMf6GZ.jpg"
+    ],
+    "sourceUrl": "https://minigt.tsm-models.com/index.php?action=product-detail&id=2502",
+    "firstSeenAt": "2026-12-21T20:58:57.851Z"
   }
 ]
